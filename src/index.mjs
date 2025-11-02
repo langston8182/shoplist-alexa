@@ -4,6 +4,7 @@
  */
 
 import { handleAddItem } from './handlers/AddItemHandler.mjs';
+import { handleGetList } from './handlers/GetListHandler.mjs';
 import { handleStopShoplist } from './handlers/StopShoplistHandler.mjs';
 import { ask } from './utils/ResponseUtils.mjs';
 
@@ -30,15 +31,18 @@ export const handler = async (event) => {
       case "AddItem":
         return await handleAddItem(slots, sessionId);
         
+      case "GetList":
+        return await handleGetList();
+        
       case "StopShoplist":
         return handleStopShoplist();
         
       default:
         console.log(`[Handler] Unknown intent: ${intentName}`);
-        return ask("Désolé, je ne connais que les intents AddItem et StopShoplist. Que voulez-vous faire ?");
+        return ask("Désolé, je ne connais que les intents AddItem, GetList et StopShoplist. Que voulez-vous faire ?");
     }
   }
 
   // Message de bienvenue pour les nouvelles sessions
-  return ask("Bienvenue dans votre liste de courses ! Voulez-vous ajouter un article ?");
+  return ask("Bienvenue dans votre liste de courses ! Voulez-vous ajouter un article ou consulter votre liste ?");
 };

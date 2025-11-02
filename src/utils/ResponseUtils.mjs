@@ -24,7 +24,7 @@ export function speak(text) {
  * @param {string} reprompt - Texte de relance si l'utilisateur ne répond pas
  * @returns {Object} Réponse Alexa formatée avec shouldEndSession: false
  */
-export function ask(text, reprompt = "Voulez-vous ajouter un article ?") {
+export function ask(text, reprompt = "Voulez-vous ajouter un article ou consulter votre liste ?") {
   return {
     version: "1.0",
     response: {
