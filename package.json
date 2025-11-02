@@ -5,9 +5,9 @@
   "main": "src/index.mjs",
   "type": "module",
   "scripts": {
-    "build": "cp src/index.mjs dist/index.mjs",
+    "build": "mkdir -p dist && cp -r src/* dist/",
     "clean": "rm -rf dist",
-    "prepare": "mkdir -p dist && npm run build"
+    "prepare": "npm run build"
   },
   "keywords": [
     "alexa",
