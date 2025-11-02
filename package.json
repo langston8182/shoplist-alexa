@@ -1,0 +1,26 @@
+{
+  "name": "shoplist-alexa-skill",
+  "version": "1.0.0",
+  "description": "Alexa Skill Lambda function for managing shopping lists",
+  "main": "src/index.mjs",
+  "type": "module",
+  "scripts": {
+    "build": "cp src/index.mjs dist/index.mjs",
+    "clean": "rm -rf dist",
+    "prepare": "mkdir -p dist && npm run build"
+  },
+  "keywords": [
+    "alexa",
+    "lambda",
+    "shopping-list",
+    "voice-assistant"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "aws-sdk": "^2.1481.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
