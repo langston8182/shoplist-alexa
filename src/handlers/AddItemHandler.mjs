@@ -32,7 +32,7 @@ async function handleAddItemWithLex(lexSlots, originalText, lexMessage) {
   console.log(`[AddItemLexHandler] Raw values - itemName: "${itemName}", rawQuantity: "${rawQuantity}", rawWeight: "${rawWeight}", unit: "${unit}"`);
 
   // Déterminer si c'est un poids ou une quantité basé sur l'unité
-  const isWeightUnit = unit && ['g', 'grammes', 'gramme', 'kg', 'kilo', 'kilos', 'kilogramme', 'kilogrammes', 'l', 'litre', 'litres', 'ml', 'millilitre', 'millilitres', 'paquets', 'paquet'].includes(unit.toLowerCase());
+  const isWeightUnit = unit && ['g', 'grammes', 'gramme', 'kg', 'kilo', 'kilos', 'kilogramme', 'kilogrammes', 'l', 'litre', 'litres', 'ml', 'millilitre', 'millilitres', 'paquets', 'paquet', 'bouteille', 'bouteilles'].includes(unit.toLowerCase());
 
   let finalQuantity = undefined;
   let finalWeight = undefined;
